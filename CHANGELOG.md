@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.29.1](https://github.com/mastermunj/global-tld-list/compare/v1.29.0...v1.29.1) (2026-11-19)
+
+### Bug Fixes
+
+* **ci:** fetch full history so releases see every commit since the last tag ([af458c1](https://github.com/mastermunj/global-tld-list/commit/af458c179e2b9d65ddbd6eed32be353f0bb4a459))
+* **data:** update .pr registry details ([211baa4](https://github.com/mastermunj/global-tld-list/commit/211baa44c82e85112731afc29c32aacad4a38142))
+
 ## 1.29.0 (2026-10-30)
 
 ### Features
