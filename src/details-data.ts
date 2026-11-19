@@ -1998,7 +1998,7 @@ export const DETAILS: Readonly<Record<string, readonly [number, string, number]>
   politie: [328, '2016-06-23', 331],
   porn: [202, '2014-12-06', 332],
   post: [432, '2012-08-07', 115],
-  pr: [-1, '', -1],
+  pr: [-1, '', 115],
   praxi: [330, '2014-07-22', 333],
   press: [340, '2014-05-31', 513],
   prime: [24, '2016-06-07', 476],
