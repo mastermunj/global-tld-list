@@ -1019,7 +1019,6 @@ export const GENERIC = [
   'wtf',
   'xbox',
   'xerox',
-  'xihuan',
   'xin',
   'xn--11b4c3d',
   'xn--1ck2e1b',
