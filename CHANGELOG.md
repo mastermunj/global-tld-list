@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.30.0](https://github.com/mastermunj/global-tld-list/compare/v1.29.1...v1.30.0) (2026-11-21)
+
+### Features
+
+* **data:** remove .xihuan ([2d8a833](https://github.com/mastermunj/global-tld-list/commit/2d8a833924f6d946d0eaf8bfcfb22aad10fd1fe4))
+
 ## [1.29.1](https://github.com/mastermunj/global-tld-list/compare/v1.29.0...v1.29.1) (2026-11-19)
 
 ### Bug Fixes
