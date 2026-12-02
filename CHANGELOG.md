@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.30.1](https://github.com/mastermunj/global-tld-list/compare/v1.30.0...v1.30.1) (2026-12-02)
+
+### Bug Fixes
+
+* **data:** update registry details for 2 TLDs ([5b1b253](https://github.com/mastermunj/global-tld-list/commit/5b1b2536a27a9c5a9219c81d344a3ee0abb5c06f))
+
 ## [1.30.0](https://github.com/mastermunj/global-tld-list/compare/v1.29.1...v1.30.0) (2026-11-21)
 
 ### Features
