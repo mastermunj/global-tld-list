@@ -2074,6 +2074,7 @@ export const SPECIAL_USE = [
   '31.172.in-addr.arpa',
   '6tisch.arpa',
   '8.e.f.ip6.arpa',
+  '9.3.3.3.3.eth-addr.arpa',
   '9.e.f.ip6.arpa',
   'a.e.f.ip6.arpa',
   'alt',
