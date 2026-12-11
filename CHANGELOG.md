@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.30.2](https://github.com/mastermunj/global-tld-list/compare/v1.30.1...v1.30.2) (2026-12-11)
+
+### Bug Fixes
+
+* **data:** update special-use domain names ([541a588](https://github.com/mastermunj/global-tld-list/commit/541a5888850f7df6b1d9e8d6dfeb68d49b3c60b5))
+
 ## [1.30.1](https://github.com/mastermunj/global-tld-list/compare/v1.30.0...v1.30.1) (2026-12-02)
 
 ### Bug Fixes
